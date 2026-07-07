@@ -1,0 +1,3 @@
+version: "1.0.0"
+seed: 42
+window: 5
